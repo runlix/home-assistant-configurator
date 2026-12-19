@@ -1,13 +1,13 @@
 {
   "image": "ghcr.io/runlix/home-assistant-configurator",
   "version": "0.7.0",
-  "sha": "0f56ca05ba38d6f30aff23d83a2553f40f3ebfa0",
-  "short_sha": "0f56ca0",
-  "published_at": "2026-12-19T06:31:31Z",
+  "sha": "1d2cf258629342a61e3b088ef9c78976549255ba",
+  "short_sha": "1d2cf25",
+  "published_at": "2026-12-19T10:57:12Z",
   "manifests": [
     {
       "tag": "0.5.2-debug",
-      "digest": "sha256:2cd638eac92783e142c98d37159e22081e977f2da509a5d0f149d984320a9a56",
+      "digest": "sha256:5fd8826dc1f25989c729656e0cea013bcb152eb93563c9059d8c2559b62da193",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -15,7 +15,7 @@
     },
     {
       "tag": "0.5.2-stable",
-      "digest": "sha256:0ad345fae75592ecc9df2749305c7a1af80b9195f2e5741a54c169c7d21d7329",
+      "digest": "sha256:2775939c0d3f6ab87890da7721205c5753bfc11d536e6cd51e700e8a5bcfafb3",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
